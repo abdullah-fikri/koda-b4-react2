@@ -1,9 +1,9 @@
 /**
- * 
- * @property {React.FormHTMLAttributes<HTMLFormElement} props 
- * @returns 
+ *
+ * @param {Object} props - Component props
+ * @param {(event: React.FormEvent<HTMLFormElement>) => void} props.onSubmit 
+ * @returns
  */
-
 export function Input({ onSubmit }) {
   return (
     <form onSubmit={onSubmit} className="flex gap-2 mt-5 mb-3">
